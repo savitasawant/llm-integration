@@ -41,4 +41,6 @@ while(true){
         // console.log(chunk.content);
         process.stdout.write(chunk.content);
     }
+
+    process.stdout.write("\n");
 }
